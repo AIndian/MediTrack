@@ -1,0 +1,6579 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Dose screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <View
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "justifyContent": "center",
+                "minHeight": 48,
+                "minWidth": 48,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Medication reminder
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Name, dose, and saved instructions
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#E8F3F1",
+                  "borderRadius": 14,
+                  "height": 48,
+                  "justifyContent": "center",
+                  "marginBottom": 12,
+                  "width": 48,
+                }
+              }
+            />
+            <Text
+              accessibilityRole="header"
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontSize": 26,
+                    "fontWeight": "700",
+                    "lineHeight": 39,
+                  },
+                  {
+                    "fontSize": 52,
+                    "lineHeight": 78,
+                  },
+                ]
+              }
+            >
+              Lisinopril
+            </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#52686C",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              10 mg
+            </Text>
+          </View>
+          <View
+            accessibilityLiveRegion="polite"
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "alignSelf": "flex-start",
+                  "borderRadius": 8,
+                  "borderWidth": 1,
+                  "flexDirection": "row",
+                  "gap": 6,
+                  "marginVertical": 12,
+                  "paddingHorizontal": 10,
+                  "paddingVertical": 5,
+                },
+                {
+                  "backgroundColor": "#E8F3F1",
+                  "borderColor": "#075E64",
+                },
+              ]
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#075E64",
+                    "fontWeight": "600",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Status: Due
+            </Text>
+          </View>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            2026-10-19 at 20:00
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Take in the morning
+          </Text>
+          <View>
+            <View
+              accessibilityLabel="Mark Taken"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 24,
+                    "justifyContent": "center",
+                    "marginTop": 12,
+                    "minHeight": 48,
+                    "paddingHorizontal": 20,
+                  },
+                  {
+                    "backgroundColor": "#075E64",
+                  },
+                  false,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#FFFFFF",
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Mark Taken
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Skip dose"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 24,
+                    "justifyContent": "center",
+                    "marginTop": 12,
+                    "minHeight": 48,
+                    "paddingHorizontal": 20,
+                  },
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#075E64",
+                    "borderWidth": 1,
+                  },
+                  false,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#075E64",
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Skip dose
+              </Text>
+            </View>
+          </View>
+          <View
+            accessibilityLabel="View medicine details"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderRadius": 24,
+                  "justifyContent": "center",
+                  "marginTop": 12,
+                  "minHeight": 48,
+                  "paddingHorizontal": 20,
+                },
+                {
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#075E64",
+                  "borderWidth": 1,
+                },
+                false,
+              ]
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#075E64",
+                    "fontWeight": "600",
+                    "textAlign": "center",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              View medicine details
+            </Text>
+          </View>
+        </View>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          You can also correct this record later in History.
+        </Text>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`History screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Dose history
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Review or correct a record
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Last 30 days • Select a status to correct an entry.
+        </Text>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Lisinopril • 2026-10-19 • 08:00
+          </Text>
+          <View
+            accessibilityLiveRegion="polite"
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "alignSelf": "flex-start",
+                  "borderRadius": 8,
+                  "borderWidth": 1,
+                  "flexDirection": "row",
+                  "gap": 6,
+                  "marginVertical": 12,
+                  "paddingHorizontal": 10,
+                  "paddingVertical": 5,
+                },
+                {
+                  "backgroundColor": "#E3F4E9",
+                  "borderColor": "#14653F",
+                },
+              ]
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#14653F",
+                    "fontWeight": "600",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Status: Taken
+            </Text>
+          </View>
+          <View>
+            <View
+              accessibilityLabel="Set Lisinopril • 2026-10-19 • 08:00 to Due"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 24,
+                    "justifyContent": "center",
+                    "marginTop": 12,
+                    "minHeight": 48,
+                    "paddingHorizontal": 20,
+                  },
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#075E64",
+                    "borderWidth": 1,
+                  },
+                  false,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#075E64",
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Set Lisinopril • 2026-10-19 • 08:00 to Due
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Set Lisinopril • 2026-10-19 • 08:00 to Skipped"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 24,
+                    "justifyContent": "center",
+                    "marginTop": 12,
+                    "minHeight": 48,
+                    "paddingHorizontal": 20,
+                  },
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#075E64",
+                    "borderWidth": 1,
+                  },
+                  false,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#075E64",
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Set Lisinopril • 2026-10-19 • 08:00 to Skipped
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`MedicineDetails screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <View
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "justifyContent": "center",
+                "minHeight": 48,
+                "minWidth": 48,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Medicine details
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Review your saved information
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#E8F3F1",
+                  "borderRadius": 14,
+                  "height": 48,
+                  "justifyContent": "center",
+                  "marginBottom": 12,
+                  "width": 48,
+                }
+              }
+            />
+            <Text
+              accessibilityRole="header"
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontSize": 26,
+                    "fontWeight": "700",
+                    "lineHeight": 39,
+                  },
+                  {
+                    "fontSize": 52,
+                    "lineHeight": 78,
+                  },
+                ]
+              }
+            >
+              Lisinopril
+            </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#52686C",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              10 mg
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "height": 16,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Instructions you entered
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Take in the morning
+          </Text>
+          <View
+            style={
+              {
+                "height": 16,
+              }
+            }
+          />
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Schedule
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Daily at 08:00, 20:00
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Active
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Refill details
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Recorded supply: 20 doses
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Low-supply threshold: 10 doses
+          </Text>
+        </View>
+        <View
+          accessibilityLabel="Edit Lisinopril"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Edit Lisinopril
+          </Text>
+        </View>
+        <View
+          accessibilityLabel="Archive medicine"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderColor": "#075E64",
+                "borderWidth": 1,
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#075E64",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Archive medicine
+          </Text>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`MedicineForm (add) screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <View
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "justifyContent": "center",
+                "minHeight": 48,
+                "minWidth": 48,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Add medicine
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Step 1 of 2 · Enter details
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Copy details from your prescription label. Times use the 24-hour clock.
+        </Text>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Medicine information
+          </Text>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Medicine name
+            </Text>
+            <TextInput
+              accessibilityLabel="Medicine name"
+              allowFontScaling={false}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value=""
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Strength / dosage
+            </Text>
+            <TextInput
+              accessibilityLabel="Strength / dosage"
+              allowFontScaling={false}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value=""
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Instructions (optional)
+            </Text>
+            <TextInput
+              accessibilityLabel="Instructions (optional)"
+              allowFontScaling={false}
+              multiline={true}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value=""
+            />
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Schedule & supply
+          </Text>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Daily times (HH:mm, separated by commas)
+            </Text>
+            <TextInput
+              accessibilityHint="Use times such as 08:00, 18:00"
+              accessibilityLabel="Daily times (HH:mm, separated by commas)"
+              allowFontScaling={false}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value=""
+            />
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#52686C",
+                    "marginTop": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Use times such as 08:00, 18:00
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Supply in doses
+            </Text>
+            <TextInput
+              accessibilityLabel="Supply in doses"
+              allowFontScaling={false}
+              keyboardType="number-pad"
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value="30"
+            />
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Review medicine"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Review medicine
+          </Text>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`MedicineForm (edit) screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <View
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "justifyContent": "center",
+                "minHeight": 48,
+                "minWidth": 48,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Edit medicine
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Step 1 of 2 · Enter details
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Copy details from your prescription label. Times use the 24-hour clock.
+        </Text>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Medicine information
+          </Text>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Medicine name
+            </Text>
+            <TextInput
+              accessibilityLabel="Medicine name"
+              allowFontScaling={false}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value="Lisinopril"
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Strength / dosage
+            </Text>
+            <TextInput
+              accessibilityLabel="Strength / dosage"
+              allowFontScaling={false}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value="10 mg"
+            />
+          </View>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Instructions (optional)
+            </Text>
+            <TextInput
+              accessibilityLabel="Instructions (optional)"
+              allowFontScaling={false}
+              multiline={true}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value="Take in the morning"
+            />
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Schedule & supply
+          </Text>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Daily times (HH:mm, separated by commas)
+            </Text>
+            <TextInput
+              accessibilityHint="Use times such as 08:00, 18:00"
+              accessibilityLabel="Daily times (HH:mm, separated by commas)"
+              allowFontScaling={false}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value="08:00, 20:00"
+            />
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#52686C",
+                    "marginTop": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Use times such as 08:00, 18:00
+            </Text>
+          </View>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Supply in doses
+            </Text>
+            <TextInput
+              accessibilityLabel="Supply in doses"
+              allowFontScaling={false}
+              keyboardType="number-pad"
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value="20"
+            />
+          </View>
+        </View>
+        <View
+          accessibilityLabel="Review medicine"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Review medicine
+          </Text>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`MedicineReview screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <View
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "justifyContent": "center",
+                "minHeight": 48,
+                "minWidth": 48,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Review medicine
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Step 2 of 2 · Check before saving
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Check these details against your prescription before saving.
+        </Text>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Aspirin
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            81 mg
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            With food
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Every day at 09:00
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Supply: 30 doses
+          </Text>
+        </View>
+        <View
+          accessibilityLabel="Save medicine"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Save medicine
+          </Text>
+        </View>
+        <View
+          accessibilityLabel="Edit details"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderColor": "#075E64",
+                "borderWidth": 1,
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#075E64",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Edit details
+          </Text>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`Medicines screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Your medicines
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        All your information, in one place
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <View
+          accessibilityLabel="Add medicine"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Add medicine
+          </Text>
+        </View>
+        <Text
+          accessibilityRole="header"
+          allowFontScaling={false}
+          style={
+            [
+              {
+                "fontSize": 26,
+                "fontWeight": "700",
+                "lineHeight": 39,
+              },
+              {
+                "fontSize": 52,
+                "lineHeight": 78,
+              },
+            ]
+          }
+        >
+          Active medicines
+        </Text>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "backgroundColor": "#E8F3F1",
+                  "borderRadius": 14,
+                  "height": 48,
+                  "justifyContent": "center",
+                  "marginBottom": 12,
+                  "width": 48,
+                }
+              }
+            />
+            <Text
+              accessibilityRole="header"
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontSize": 26,
+                    "fontWeight": "700",
+                    "lineHeight": 39,
+                  },
+                  {
+                    "fontSize": 52,
+                    "lineHeight": 78,
+                  },
+                ]
+              }
+            >
+              Lisinopril
+            </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#52686C",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              10 mg
+            </Text>
+          </View>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Schedule: 08:00, 20:00
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Supply: 20 doses
+          </Text>
+          <View
+            accessibilityLabel="View details for Lisinopril"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderRadius": 24,
+                  "justifyContent": "center",
+                  "marginTop": 12,
+                  "minHeight": 48,
+                  "paddingHorizontal": 20,
+                },
+                {
+                  "backgroundColor": "#075E64",
+                },
+                false,
+              ]
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#FFFFFF",
+                    "fontWeight": "600",
+                    "textAlign": "center",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              View details for Lisinopril
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`Settings screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Settings & sharing
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Your preferences and privacy
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "gap": 12,
+                "minHeight": 48,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "flex": 1,
+                }
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "fontWeight": "600",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Larger text
+              </Text>
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#52686C",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Quick switch: 100% or 200%
+              </Text>
+            </View>
+            <RCTSwitch
+              accessibilityLabel="Larger text"
+              accessibilityRole="switch"
+              onChange={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              onTintColor="#075E64"
+              style={
+                {
+                  "alignSelf": "flex-start",
+                }
+              }
+              value={false}
+            />
+          </View>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Text size: 100%
+          </Text>
+          <View
+            accessibilityLabel="Text size"
+            accessibilityRole="radiogroup"
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 6,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Text size
+            </Text>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "flexWrap": "wrap",
+                  "gap": 8,
+                }
+              }
+            >
+              <View
+                accessibilityLabel="100%"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": true,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    {
+                      "backgroundColor": "#075E64",
+                    },
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#FFFFFF",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  100%
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="125%"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": false,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#075E64",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  125%
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="150%"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": false,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#075E64",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  150%
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="175%"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": false,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#075E64",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  175%
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="200%"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": false,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#075E64",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  200%
+                </Text>
+              </View>
+            </View>
+          </View>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#52686C",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Your device’s larger text setting still applies.
+          </Text>
+        </View>
+        <View
+          accessibilityLabel="Symptoms"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Symptoms
+          </Text>
+        </View>
+        <View
+          accessibilityLabel="Appointment summary"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Appointment summary
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Reminders
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Reminders are off.
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Privacy & sharing
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Saved on this device. Sharing is off.
+          </Text>
+        </View>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {
+                "color": "#52686C",
+              },
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Prototype storage is not encrypted. Use sample information only.
+        </Text>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`Summary screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <View
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "justifyContent": "center",
+                "minHeight": 48,
+                "minWidth": 48,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Appointment summary
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        A clear view of your recent health
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <View
+          accessibilityLabel="Date range"
+          accessibilityRole="radiogroup"
+          style={
+            {
+              "marginVertical": 8,
+            }
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontWeight": "600",
+                  "marginBottom": 6,
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Date range
+          </Text>
+          <View
+            style={
+              {
+                "flexDirection": "row",
+                "flexWrap": "wrap",
+                "gap": 8,
+              }
+            }
+          >
+            <View
+              accessibilityLabel="Last 7 days"
+              accessibilityRole="radio"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": true,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#075E64",
+                    "borderRadius": 24,
+                    "borderWidth": 1,
+                    "justifyContent": "center",
+                    "minHeight": 48,
+                    "minWidth": 48,
+                    "paddingHorizontal": 16,
+                  },
+                  {
+                    "backgroundColor": "#075E64",
+                  },
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#FFFFFF",
+                      "fontWeight": "600",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Last 7 days
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Last 30 days"
+              accessibilityRole="radio"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": false,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#075E64",
+                    "borderRadius": 24,
+                    "borderWidth": 1,
+                    "justifyContent": "center",
+                    "minHeight": 48,
+                    "minWidth": 48,
+                    "paddingHorizontal": 16,
+                  },
+                  false,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#075E64",
+                      "fontWeight": "600",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Last 30 days
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Recorded doses
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            1 taken of 1 recorded doses
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Unrecorded doses are not included in this count.
+          </Text>
+        </View>
+        <Text
+          accessibilityRole="header"
+          allowFontScaling={false}
+          style={
+            [
+              {
+                "fontSize": 26,
+                "fontWeight": "700",
+                "lineHeight": 39,
+              },
+              {
+                "fontSize": 52,
+                "lineHeight": 78,
+              },
+            ]
+          }
+        >
+          Current medicines
+        </Text>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Lisinopril • 10 mg • 08:00, 20:00 • Supply: 20
+        </Text>
+        <Text
+          accessibilityRole="header"
+          allowFontScaling={false}
+          style={
+            [
+              {
+                "fontSize": 26,
+                "fontWeight": "700",
+                "lineHeight": 39,
+              },
+              {
+                "fontSize": 52,
+                "lineHeight": 78,
+              },
+            ]
+          }
+        >
+          Symptoms
+        </Text>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Headache • Mild • Morning
+        </Text>
+        <Text
+          accessibilityRole="header"
+          allowFontScaling={false}
+          style={
+            [
+              {
+                "fontSize": 26,
+                "fontWeight": "700",
+                "lineHeight": 39,
+              },
+              {
+                "fontSize": 52,
+                "lineHeight": 78,
+              },
+            ]
+          }
+        >
+          Dose records
+        </Text>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Lisinopril • 2026-10-19 • 08:00 • Taken
+        </Text>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          Allergies and medication changes are not tracked in this build. This summary stays on your device; export and sharing are unavailable.
+        </Text>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`Symptoms screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <View
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "justifyContent": "center",
+                "minHeight": 48,
+                "minWidth": 48,
+              }
+            }
+          />
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Symptoms
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Keep a note for your next visit
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Symptom
+            </Text>
+            <TextInput
+              accessibilityLabel="Symptom"
+              allowFontScaling={false}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value=""
+            />
+          </View>
+          <View
+            accessibilityLabel="Severity"
+            accessibilityRole="radiogroup"
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 6,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Severity
+            </Text>
+            <View
+              style={
+                {
+                  "flexDirection": "row",
+                  "flexWrap": "wrap",
+                  "gap": 8,
+                }
+              }
+            >
+              <View
+                accessibilityLabel="Mild"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": true,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    {
+                      "backgroundColor": "#075E64",
+                    },
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#FFFFFF",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  Mild
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="Moderate"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": false,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#075E64",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  Moderate
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="Severe"
+                accessibilityRole="radio"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": false,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderRadius": 24,
+                      "borderWidth": 1,
+                      "justifyContent": "center",
+                      "minHeight": 48,
+                      "minWidth": 48,
+                      "paddingHorizontal": 16,
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#075E64",
+                        "fontWeight": "600",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  Severe
+                </Text>
+              </View>
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "marginVertical": 8,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "600",
+                    "marginBottom": 4,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Notes (optional)
+            </Text>
+            <TextInput
+              accessibilityLabel="Notes (optional)"
+              allowFontScaling={false}
+              multiline={true}
+              onChangeText={[Function]}
+              style={
+                [
+                  {
+                    "backgroundColor": "#FFFFFF",
+                    "borderColor": "#52686C",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "color": "#1B1B1B",
+                    "minHeight": 48,
+                    "paddingHorizontal": 12,
+                    "paddingVertical": 10,
+                  },
+                  {
+                    "fontSize": 32,
+                  },
+                  null,
+                ]
+              }
+              value=""
+            />
+          </View>
+          <View
+            accessibilityLabel="Save symptom"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderRadius": 24,
+                  "justifyContent": "center",
+                  "marginTop": 12,
+                  "minHeight": 48,
+                  "paddingHorizontal": 20,
+                },
+                {
+                  "backgroundColor": "#075E64",
+                },
+                false,
+              ]
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#FFFFFF",
+                    "fontWeight": "600",
+                    "textAlign": "center",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Save symptom
+            </Text>
+          </View>
+        </View>
+        <Text
+          accessibilityRole="header"
+          allowFontScaling={false}
+          style={
+            [
+              {
+                "fontSize": 26,
+                "fontWeight": "700",
+                "lineHeight": 39,
+              },
+              {
+                "fontSize": 52,
+                "lineHeight": 78,
+              },
+            ]
+          }
+        >
+          Recorded symptoms
+        </Text>
+        <View
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderColor": "#D5E3E0",
+              "borderRadius": 18,
+              "borderWidth": 1,
+              "marginVertical": 8,
+              "padding": 20,
+            }
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Headache • Mild
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            2026-10-19
+          </Text>
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {},
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            Morning
+          </Text>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
+
+exports[`Today screen matches snapshot 1`] = `
+<RNCSafeAreaView
+  edges={
+    {
+      "bottom": "additive",
+      "left": "additive",
+      "right": "additive",
+      "top": "additive",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#F6FAF9",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderBottomColor": "#D5E3E0",
+        "borderBottomWidth": 1,
+        "paddingHorizontal": 20,
+        "paddingVertical": 11,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 12,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "gap": 8,
+            }
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                },
+                {
+                  "fontSize": 36,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            MediTrack
+          </Text>
+        </View>
+      </View>
+      <Text>
+        9:00 AM
+      </Text>
+    </View>
+  </View>
+  <RCTScrollView
+    contentContainerStyle={
+      [
+        {
+          "alignSelf": "center",
+          "maxWidth": 1120,
+          "width": "100%",
+        },
+        {
+          "padding": 20,
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        accessibilityRole="header"
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "fontSize": 32,
+              "fontWeight": "700",
+              "letterSpacing": -1,
+              "lineHeight": 48,
+            },
+            {
+              "fontSize": 64,
+              "lineHeight": 96,
+            },
+          ]
+        }
+      >
+        Today
+      </Text>
+      <Text
+        allowFontScaling={false}
+        style={
+          [
+            {
+              "color": "#52686C",
+            },
+            {
+              "fontSize": 32,
+              "lineHeight": undefined,
+            },
+          ]
+        }
+      >
+        Your daily medication plan
+      </Text>
+      <View
+        style={
+          {
+            "height": 24,
+          }
+        }
+      />
+      <View>
+        <Text
+          allowFontScaling={false}
+          style={
+            [
+              {},
+              {
+                "fontSize": 32,
+                "lineHeight": undefined,
+              },
+            ]
+          }
+        >
+          2026-10-19
+        </Text>
+        <View
+          accessibilityLabel="View your medicines"
+          accessibilityRole="button"
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            [
+              {
+                "alignItems": "center",
+                "borderRadius": 24,
+                "justifyContent": "center",
+                "marginTop": 12,
+                "minHeight": 48,
+                "paddingHorizontal": 20,
+              },
+              {
+                "backgroundColor": "#075E64",
+              },
+              false,
+            ]
+          }
+        >
+          <Text
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "color": "#FFFFFF",
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                },
+                {
+                  "fontSize": 32,
+                  "lineHeight": undefined,
+                },
+              ]
+            }
+          >
+            View your medicines
+          </Text>
+        </View>
+        <View>
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Next dose
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#D5E3E0",
+                  "borderRadius": 18,
+                  "borderWidth": 1,
+                  "marginVertical": 8,
+                  "padding": 20,
+                },
+                {
+                  "borderColor": "#075E64",
+                  "borderWidth": 2,
+                },
+              ]
+            }
+          >
+            <View>
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "#E8F3F1",
+                    "borderRadius": 14,
+                    "height": 48,
+                    "justifyContent": "center",
+                    "marginBottom": 12,
+                    "width": 48,
+                  }
+                }
+              />
+              <Text
+                accessibilityRole="header"
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "fontSize": 26,
+                      "fontWeight": "700",
+                      "lineHeight": 39,
+                    },
+                    {
+                      "fontSize": 52,
+                      "lineHeight": 78,
+                    },
+                  ]
+                }
+              >
+                Lisinopril
+              </Text>
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#52686C",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                10 mg
+              </Text>
+            </View>
+            <View
+              accessibilityLiveRegion="polite"
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "flex-start",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "flexDirection": "row",
+                    "gap": 6,
+                    "marginVertical": 12,
+                    "paddingHorizontal": 10,
+                    "paddingVertical": 5,
+                  },
+                  {
+                    "backgroundColor": "#E3F4E9",
+                    "borderColor": "#14653F",
+                  },
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#14653F",
+                      "fontWeight": "600",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Status: Taken
+              </Text>
+            </View>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "700",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              08:00
+            </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {},
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Take in the morning
+            </Text>
+            <View>
+              <View
+                accessibilityLabel="Mark Taken"
+                accessibilityRole="button"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "borderRadius": 24,
+                      "justifyContent": "center",
+                      "marginTop": 12,
+                      "minHeight": 48,
+                      "paddingHorizontal": 20,
+                    },
+                    {
+                      "backgroundColor": "#075E64",
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#FFFFFF",
+                        "fontWeight": "600",
+                        "textAlign": "center",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  Mark Taken
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="Skip dose"
+                accessibilityRole="button"
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                style={
+                  [
+                    {
+                      "alignItems": "center",
+                      "borderRadius": 24,
+                      "justifyContent": "center",
+                      "marginTop": 12,
+                      "minHeight": 48,
+                      "paddingHorizontal": 20,
+                    },
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "#075E64",
+                      "borderWidth": 1,
+                    },
+                    false,
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    [
+                      {
+                        "color": "#075E64",
+                        "fontWeight": "600",
+                        "textAlign": "center",
+                      },
+                      {
+                        "fontSize": 32,
+                        "lineHeight": undefined,
+                      },
+                    ]
+                  }
+                >
+                  Skip dose
+                </Text>
+              </View>
+            </View>
+            <View
+              accessibilityLabel="Open Lisinopril dose at 08:00"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 24,
+                    "justifyContent": "center",
+                    "marginTop": 12,
+                    "minHeight": 48,
+                    "paddingHorizontal": 20,
+                  },
+                  {
+                    "backgroundColor": "#075E64",
+                  },
+                  false,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#FFFFFF",
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Open Lisinopril dose at 08:00
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View>
+          <Text
+            accessibilityRole="header"
+            allowFontScaling={false}
+            style={
+              [
+                {
+                  "fontSize": 26,
+                  "fontWeight": "700",
+                  "lineHeight": 39,
+                },
+                {
+                  "fontSize": 52,
+                  "lineHeight": 78,
+                },
+              ]
+            }
+          >
+            Later today
+          </Text>
+          <View
+            style={
+              [
+                {
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#D5E3E0",
+                  "borderRadius": 18,
+                  "borderWidth": 1,
+                  "marginVertical": 8,
+                  "padding": 20,
+                },
+                false,
+              ]
+            }
+          >
+            <View>
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "#E8F3F1",
+                    "borderRadius": 14,
+                    "height": 48,
+                    "justifyContent": "center",
+                    "marginBottom": 12,
+                    "width": 48,
+                  }
+                }
+              />
+              <Text
+                accessibilityRole="header"
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "fontSize": 26,
+                      "fontWeight": "700",
+                      "lineHeight": 39,
+                    },
+                    {
+                      "fontSize": 52,
+                      "lineHeight": 78,
+                    },
+                  ]
+                }
+              >
+                Lisinopril
+              </Text>
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#52686C",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                10 mg
+              </Text>
+            </View>
+            <View
+              accessibilityLiveRegion="polite"
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "flex-start",
+                    "borderRadius": 8,
+                    "borderWidth": 1,
+                    "flexDirection": "row",
+                    "gap": 6,
+                    "marginVertical": 12,
+                    "paddingHorizontal": 10,
+                    "paddingVertical": 5,
+                  },
+                  {
+                    "backgroundColor": "#E8F3F1",
+                    "borderColor": "#075E64",
+                  },
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#075E64",
+                      "fontWeight": "600",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Status: Due
+              </Text>
+            </View>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontWeight": "700",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              20:00
+            </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {},
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Take in the morning
+            </Text>
+            <View
+              accessibilityLabel="Open Lisinopril dose at 20:00"
+              accessibilityRole="button"
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onBlur={[Function]}
+              onClick={[Function]}
+              onFocus={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "borderRadius": 24,
+                    "justifyContent": "center",
+                    "marginTop": 12,
+                    "minHeight": 48,
+                    "paddingHorizontal": 20,
+                  },
+                  {
+                    "backgroundColor": "#075E64",
+                  },
+                  false,
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  [
+                    {
+                      "color": "#FFFFFF",
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                    },
+                    {
+                      "fontSize": 32,
+                      "lineHeight": undefined,
+                    },
+                  ]
+                }
+              >
+                Open Lisinopril dose at 20:00
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View>
+          <View
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderColor": "#D5E3E0",
+                "borderRadius": 18,
+                "borderWidth": 1,
+                "marginVertical": 8,
+                "padding": 20,
+              }
+            }
+          >
+            <Text
+              accessibilityRole="header"
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "fontSize": 26,
+                    "fontWeight": "700",
+                    "lineHeight": 39,
+                  },
+                  {
+                    "fontSize": 52,
+                    "lineHeight": 78,
+                  },
+                ]
+              }
+            >
+              Your day, at a glance
+            </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {},
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              1 of 2 doses recorded Taken
+            </Text>
+            <View
+              accessibilityLabel="Doses recorded today"
+              accessibilityRole="progressbar"
+              accessibilityValue={
+                {
+                  "max": 2,
+                  "min": 0,
+                  "now": 1,
+                }
+              }
+              accessible={true}
+              style={
+                {
+                  "backgroundColor": "#E8F3F1",
+                  "borderRadius": 6,
+                  "height": 12,
+                  "marginTop": 12,
+                  "overflow": "hidden",
+                }
+              }
+            >
+              <View
+                style={
+                  [
+                    {
+                      "backgroundColor": "#075E64",
+                      "height": "100%",
+                    },
+                    {
+                      "width": "50%",
+                    },
+                  ]
+                }
+              />
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderColor": "#D5E3E0",
+                "borderRadius": 18,
+                "borderWidth": 1,
+                "marginVertical": 8,
+                "padding": 20,
+              }
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {},
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              No connection
+            </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#52686C",
+                    "marginTop": 8,
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Prototype: your information is saved only on this device and is not encrypted. Do not enter real health information.
+            </Text>
+          </View>
+          <View
+            accessibilityLabel="Log symptom"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderRadius": 24,
+                  "justifyContent": "center",
+                  "marginTop": 12,
+                  "minHeight": 48,
+                  "paddingHorizontal": 20,
+                },
+                {
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#075E64",
+                  "borderWidth": 1,
+                },
+                false,
+              ]
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#075E64",
+                    "fontWeight": "600",
+                    "textAlign": "center",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Log symptom
+            </Text>
+          </View>
+          <View
+            accessibilityLabel="Appointment summary"
+            accessibilityRole="button"
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onBlur={[Function]}
+            onClick={[Function]}
+            onFocus={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderRadius": 24,
+                  "justifyContent": "center",
+                  "marginTop": 12,
+                  "minHeight": 48,
+                  "paddingHorizontal": 20,
+                },
+                {
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "#075E64",
+                  "borderWidth": 1,
+                },
+                false,
+              ]
+            }
+          >
+            <Text
+              allowFontScaling={false}
+              style={
+                [
+                  {
+                    "color": "#075E64",
+                    "fontWeight": "600",
+                    "textAlign": "center",
+                  },
+                  {
+                    "fontSize": 32,
+                    "lineHeight": undefined,
+                  },
+                ]
+              }
+            >
+              Appointment summary
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</RNCSafeAreaView>
+`;
