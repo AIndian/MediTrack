@@ -1,0 +1,123 @@
+{
+  "name": "meditrack-desktop",
+  "version": "1.0.0",
+  "description": "MediTrack accessible Electron + React desktop medication management application",
+  "main": "electron.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174 --strictPort",
+    "start": "electron . --prod",
+    "desktop": "concurrently -k \"npm:dev\" \"wait-on http://127.0.0.1:5174 && electron .\"",
+    "build": "vite build",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint .",
+    "dist:win": "npm run build && electron-builder --win nsis",
+    "pack:win": "npm run build && electron-builder --win dir",
+    "start:prod": "npm run build && electron . --prod",
+    "release:win": "npm run build && electron-builder --win nsis --publish always",
+    "installer:nsis": "npm run build && electron-builder --win dir && makensis build-installer/installer.nsi",
+    "test:a11y": "npm run build && node a11y/electron-a11y.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/preset-react": "^7.26.0",
+    "@eslint/js": "^9.20.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@vitejs/plugin-react": "^6.3.0",
+    "axe-core": "^4.14.1",
+    "babel-jest": "^29.7.0",
+    "concurrently": "^9.1.2",
+    "electron": "^45.3.1",
+    "electron-builder": "^26.18.0",
+    "eslint": "^9.20.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "globals": "^16.0.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "playwright": "^1.56.1",
+    "vite": "^8.3.8",
+    "wait-on": "^8.0.2"
+  },
+  "dependencies": {
+    "electron-updater": "^6.6.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "build": {
+    "appId": "edu.umgc.meditrack.desktop",
+    "productName": "MediTrack Desktop",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron.cjs",
+      "preload.cjs",
+      "main/**/*",
+      "shared/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "AIndian",
+        "repo": "MediTrack",
+        "releaseType": "release"
+      }
+    ]
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "transform": {
+      "^.+\\.[jt]sx?$": "babel-jest"
+    },
+    "moduleNameMapper": {
+      "\\.css$": "<rootDir>/tests/__mocks__/styleMock.cjs",
+      "^electron-updater$": "<rootDir>/tests/__mocks__/electron-updater.cjs"
+    },
+    "collectCoverageFrom": [
+      "src/**/*.{js,jsx}",
+      "main/**/*.cjs",
+      "shared/**/*.cjs",
+      "preload.cjs",
+      "electron.cjs"
+    ],
+    "coverageDirectory": "coverage",
+    "coverageReporters": [
+      "text",
+      "html",
+      "lcov"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 95,
+        "branches": 90,
+        "functions": 95,
+        "lines": 95
+      }
+    },
+    "testMatch": [
+      "**/tests/**/*.test.js",
+      "**/tests/**/*.test.jsx",
+      "**/tests/**/*.test.cjs"
+    ]
+  }
+}

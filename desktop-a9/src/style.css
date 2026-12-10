@@ -1,0 +1,256 @@
+/* Design tokens. tests/accessibility.test.jsx verifies the contrast of these pairs. */
+:root {
+  --text: #253347;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --accent: #075e64;
+  --nav-bg: #f1f5f9;
+  --nav-active-bg: #dbeafe;
+  --accent-strong: #064a4f; /* >= 7:1 on every light background (AAA 1.4.6) */
+  --muted: #3f5559; /* >= 7:1 (AAA) */
+  --error: #a31515;
+  --border-ui: #5f7185; /* >= 3:1 on every background (WCAG 1.4.11 non-text contrast) */
+}
+
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px "Segoe UI", Arial, sans-serif;
+  color: #253347;
+  background: #f8fafc;
+}
+
+button, input { font: inherit; }
+button { cursor: pointer; }
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #075e64;
+  outline-offset: 3px;
+}
+
+header {
+  background: #14283e;
+  color: white;
+  padding: 18px 26px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.layout {
+  display: flex;
+  min-height: calc(100vh - 66px);
+}
+
+nav {
+  width: 240px;
+  flex-shrink: 0;
+  background: #f1f5f9;
+  padding: 24px 12px;
+  border-right: 1px solid #d8e1eb;
+}
+
+nav button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 14px;
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+nav button.active {
+  background: #dbeafe;
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  padding: 25px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.toolbar button,
+.primary {
+  padding: 11px 16px;
+  border: 1px solid var(--border-ui);
+  border-radius: 8px;
+  background: white;
+}
+
+.primary {
+  background: #075e64;
+  color: white;
+  border-color: #075e64;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 0 0 22px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e0e7ef;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 8px #14283e0b;
+}
+
+.card h2 {
+  font-size: 19px;
+  margin: 0 0 15px;
+}
+
+.card p { line-height: 1.6; }
+
+progress {
+  width: 100%;
+  height: 18px;
+  accent-color: #075e64;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0008;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.modal {
+  width: min(460px, 100%);
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 12px 40px #0004;
+}
+
+.modal input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 14px 0;
+  border: 1px solid var(--border-ui);
+  border-radius: 7px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.modal-actions button {
+  padding: 10px 15px;
+}
+
+.muted, .status { color: var(--muted); }
+
+.status {
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.error { color: #a31515; }
+
+@media (max-width: 750px) {
+  .layout { display: block; }
+
+  nav {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    gap: 5px;
+    padding: 10px;
+  }
+
+  nav button { white-space: nowrap; flex: 0 0 auto; width: auto; padding-left: 18px; padding-right: 18px; }
+  main { padding: 18px; }
+}
+
+/* ---------- Accessibility additions ---------- */
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 200;
+  padding: 10px 16px;
+  background: #fff;
+  color: #14283e;
+  border: 2px solid #075e64;
+  border-radius: 6px;
+}
+.skip-link:focus { top: 8px; }
+
+a:focus-visible,
+[tabindex="-1"]:focus-visible {
+  outline: 3px solid #075e64;
+  outline-offset: 3px;
+}
+h1:focus, #content:focus, .modal:focus { outline: none; }
+
+.plain-list { list-style: none; margin: 0; padding: 0; }
+.plain-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e7ef;
+}
+.row-actions { display: inline-flex; gap: 8px; }
+button.small { padding: 6px 12px; border: 1px solid var(--border-ui); border-radius: 6px; background: #fff; }
+button:disabled { cursor: not-allowed; opacity: 0.55; }
+
+/* Keep nav buttons readable when the OS asks for more contrast */
+@media (prefers-contrast: more) {
+  body { color: #000; background: #fff; }
+  nav button.active { background: #fff; color: #000; border: 2px solid #000; }
+  .toolbar button, .primary, button.small { border: 2px solid #000; }
+  .card { border: 2px solid #000; }
+  .muted, .status { color: #000; }
+}
+
+/* Windows High Contrast / forced-colors: use system colours and visible borders */
+@media (forced-colors: active) {
+  header { border-bottom: 1px solid CanvasText; }
+  nav button { border: 1px solid ButtonText; }
+  nav button.active { border: 3px solid Highlight; font-weight: 700; }
+  .card, .modal { border: 1px solid CanvasText; }
+  button:focus-visible, input:focus-visible, a:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
+  progress { forced-color-adjust: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* AAA 2.5.5 Target Size: every control is at least 44 x 44 CSS px */
+button, input, .skip-link { min-height: 44px; }
+button { min-width: 44px; }
+::placeholder { color: var(--muted); opacity: 1; }
